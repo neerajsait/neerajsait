@@ -81,9 +81,10 @@ flowchart LR
 
 ### 💼 RecruiterService — Recruitment Management System
 
-**Built with:** `Java` `Spring Boot` `Hibernate / JPA` `MySQL` `JSP` `JavaMail` `JUnit` `Docker` `GitHub Actions` `Oracle Cloud`
+**Built with:** `Java` `Spring Boot` `MySQL` `JSP` `JavaMail` `JUnit` `Docker` `GitHub Actions` `Oracle Cloud`
 
-The recruiter module of a Campus Recruitment Portal. It started as an **academic team project built as microservices** and was later **combined into a monolith** (main repo: [JFSDSDPProject](https://github.com/neerajsait/JFSDSDPProject)). I built the **Recruiter module**, then took it out as a **standalone service**, containerized it with Docker and deployed it on **Oracle Cloud**.
+The recruiter module of a Campus Recruitment Portal (main repo: [JFSDSDPProject](https://github.com/neerajsait/JFSDSDPProject)). Consolidated the initial 3-service architecture into a modular monolith to optimize cloud hosting cost and deployment simplicity. I built the **Recruiter module**, then took it out as a **standalone service**, containerized it with Docker and deployed it on **Oracle Cloud**.
+
 
 ```mermaid
 flowchart LR
@@ -95,7 +96,7 @@ flowchart LR
 
 * Recruiter login, dashboard, job postings and tasks
 * CSRF protection, CSP with nonces, OTP-based password recovery
-* JUnit/Mockito test suite, Actuator health endpoints and GitHub Actions CI
+* JUnit, Actuator health endpoints and GitHub Actions CI
 
 > This standalone version is maintained by me and may differ from the main team repo, mainly in the UI.
 
