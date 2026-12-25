@@ -25,4 +25,4 @@
 
 <a href="https://github.com/neerajsait">GitHub</a> · <a href="https://neerajsait.netlify.app/">Website</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=neerajsait">GitSkins</a></sub>
+<sub>Commit Metro · every line is a language, every stop a project ·</a></sub>
