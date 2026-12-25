@@ -3,7 +3,7 @@
   <img src="https://www.gitskins.com/api/section/metro-map?username=neerajsait&mode=dark&v=2026-11-11" width="100%" alt="Tiruveedhi Neeraj Venkata Sai 's repositories as a metro map, one line per language" />
 </picture></a>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
+
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=neerajsait&mode=light&v=2026-11-11" />
